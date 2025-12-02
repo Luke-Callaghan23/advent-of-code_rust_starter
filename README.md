@@ -12,7 +12,17 @@ git remote add origin <YOUR GIT URL>
 
 To start pushing to your own git.
 
-To use:
+Then, before pushing anything make sure you run:
+
+```
+git rm -r --cached data
+git add .
+git commit -m "Removed data folder from git"
+```
+
+Because AOC does not want their input data shared publicly.
+
+To start run, use:
 
 `cargo run -- --help`
 
